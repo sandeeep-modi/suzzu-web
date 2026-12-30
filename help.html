@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Help with Suzzu</title>
 <meta name="description" content="Tell us what went wrong with Suzzu, or what you would like Miso to do.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://tally.so; frame-src https://tally.so; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src https://script.google.com https://script.googleusercontent.com; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'">
 <link rel="icon" href="media/icon.png">
 <link rel="preload" href="media/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
@@ -26,7 +26,6 @@
     <img src="assets/panel/surprise.png" alt="Miso looking surprised">
   </div>
   <div class="sheet">
-    <div id="tally" hidden></div>
     <form id="report">
       <fieldset><legend>What is it about?</legend><div class="kinds">
         <label><input type="radio" name="kind" value="Problem" checked><span><b>A problem</b>Something does not work</span></label>
@@ -36,10 +35,12 @@
         <label><input type="radio" name="computer" value="Mac, Apple silicon"><span>Mac, M1 or newer</span></label>
         <label><input type="radio" name="computer" value="Mac, Intel"><span>Mac, Intel</span></label>
         <label><input type="radio" name="computer" value="Windows"><span>Windows</span></label></div></fieldset>
-      <label class="field" for="short">In a few words</label><input id="short" maxlength="90" required placeholder="Miso does not come back after a call">
-      <label class="field" for="long">What happened?</label><textarea id="long" rows="6" maxlength="3000" required></textarea>
-      <button class="button">Continue on GitHub</button>
-      <p class="fine">This opens GitHub with everything filled in, for you to check and send. You need a free GitHub account, and what you write there can be read by anyone.</p>
+      <label class="field" for="short">In a few words</label><input id="short" name="short" maxlength="90" required placeholder="Miso does not come back after a call">
+      <label class="field" for="long">What happened?</label><textarea id="long" name="long" rows="6" maxlength="3000" required></textarea>
+      <div id="reply"><label class="field" for="email">Your email, if you would like a reply</label><input id="email" name="email" type="email" maxlength="200" autocomplete="email"></div>
+      <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+      <button class="button">Send</button>
+      <p class="fine" id="where">It is kept in a private Google Sheet that only the makers of Suzzu can open. Your email is used for the reply and nothing else.</p>
     </form>
     <p id="sent" role="status"></p>
   </div>
