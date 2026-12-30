@@ -28,12 +28,13 @@
   <p class="lead">Suzzu is a small cat that lives at the edge of your screen. It keeps you company, reminds you to drink, stretch and rest your eyes, and steps out when you need to focus.</p>
   <div class="get">
     <a class="button for-mac" href="#download">Download for Mac</a>
-    <a class="button for-windows" href="https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.0/Suzzu-0.1.0-windows-setup.exe">Download for Windows</a>
+    <a class="button for-windows" href="https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.1/Suzzu-0.1.1-windows-setup.exe">Download for Windows</a>
   </div>
   <p class="fine">Free, no account. macOS 13 or later, Windows 10 or later.</p>
   <p class="on-phone">Open this page on your computer to download Suzzu.</p>
   <figure id="player" class="player" aria-label="The Suzzu film, 32 seconds">
     <video id="film" src="media/intro.mp4" poster="media/poster.jpg" width="1920" height="1080" muted playsinline preload="auto"></video>
+    <i class="spin" aria-hidden="true"></i>
     <button id="sound" class="watch"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg><span>Watch with sound</span><small>0:32</small></button>
     <div class="controls">
       <button id="toggle" aria-label="Pause"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path class="i-play" d="M7 4.5v15l12.5-7.5z"/><path class="i-pause" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button>
@@ -120,12 +121,12 @@
   <p class="lead">Free for Mac and Windows.</p>
   <div class="files">
     <article><h3>Mac</h3><p>macOS 13 or later</p>
-      <a class="button" href="https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.0/Suzzu-0.1.0-mac-arm64.dmg">Apple silicon <span>120 MB</span></a>
-      <a class="button second" href="https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.0/Suzzu-0.1.0-mac-x64.dmg">Intel <span>127 MB</span></a>
+      <a class="button" href="https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.1/Suzzu-0.1.1-mac-arm64.dmg">Apple silicon <span>120 MB</span></a>
+      <a class="button second" href="https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.1/Suzzu-0.1.1-mac-x64.dmg">Intel <span>127 MB</span></a>
       <p class="fine">M1 and newer Macs have Apple silicon. Apple menu &gt; About This Mac tells you which chip is yours.</p>
       <details><summary>Opening it the first time</summary><ol><li>Open the file and drag Suzzu into Applications.</li><li>Open Suzzu. macOS says it cannot check it, because Suzzu has no paid Apple certificate yet.</li><li>Go to System Settings &gt; Privacy &amp; Security and choose <b>Open Anyway</b>.</li></ol></details></article>
     <article><h3>Windows</h3><p>Windows 10 or later, 64-bit</p>
-      <a class="button" href="https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.0/Suzzu-0.1.0-windows-setup.exe">Windows <span>105 MB</span></a>
+      <a class="button" href="https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.1/Suzzu-0.1.1-windows-setup.exe">Windows <span>105 MB</span></a>
       <details><summary>Opening it the first time</summary><ol><li>Open the file you downloaded.</li><li>Windows may show a blue SmartScreen window, because Suzzu has no paid certificate yet.</li><li>Choose <b>More info</b>, then <b>Run anyway</b>.</li></ol></details></article>
   </div>
 </div></section>
@@ -156,6 +157,7 @@
 
 <svg id="string" aria-hidden="true"><path fill="none" stroke="#1e8fe0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
 <iframe id="cat" title="Miso the cat" tabindex="-1"></iframe>
+<div id="coming" role="status"><svg viewBox="0 0 20 20" aria-hidden="true"><ellipse cx="10" cy="13.5" rx="4.6" ry="3.8"/><ellipse cx="3.6" cy="9" rx="1.9" ry="2.5"/><ellipse cx="7.6" cy="5" rx="1.9" ry="2.6"/><ellipse cx="12.4" cy="5" rx="1.9" ry="2.6"/><ellipse cx="16.4" cy="9" rx="1.9" ry="2.5"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><ellipse cx="10" cy="13.5" rx="4.6" ry="3.8"/><ellipse cx="3.6" cy="9" rx="1.9" ry="2.5"/><ellipse cx="7.6" cy="5" rx="1.9" ry="2.6"/><ellipse cx="12.4" cy="5" rx="1.9" ry="2.6"/><ellipse cx="16.4" cy="9" rx="1.9" ry="2.5"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><ellipse cx="10" cy="13.5" rx="4.6" ry="3.8"/><ellipse cx="3.6" cy="9" rx="1.9" ry="2.5"/><ellipse cx="7.6" cy="5" rx="1.9" ry="2.6"/><ellipse cx="12.4" cy="5" rx="1.9" ry="2.6"/><ellipse cx="16.4" cy="9" rx="1.9" ry="2.5"/></svg><span>Miso is on the way</span></div>
 <button id="touch" hidden aria-label="Pet Miso and open the chat"></button>
 <button id="ask" aria-expanded="false" aria-controls="chat">Chat<span> with Miso</span></button>
 <section id="chat" hidden aria-label="Chat with Miso">

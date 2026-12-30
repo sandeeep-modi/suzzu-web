@@ -10,9 +10,16 @@
     /* Dragging is handled by the app (so a click can pet the cat). */
     body { user-select: none; }
     canvas { display: block; position: absolute; left: 0; top: 0; will-change: transform; }
+    /* only seen when the drawings take a while: a slow disk, or the first start */
+    #coming { position: absolute; bottom: 36px; width: 100px; margin-left: -50px; display: flex; justify-content: center; gap: 8px; padding: 11px 0; border-radius: 24px; background: #fff; box-shadow: 0 0 0 1px #17122b1f, 0 4px 14px #17122b2e; animation: late .25s .5s both; }
+    #coming[hidden] { display: none; }
+    #coming svg { width: 20px; height: 20px; fill: #5b2ee6; animation: step 1.2s infinite both; } #coming svg:nth-child(2) { animation-delay: .2s; } #coming svg:nth-child(3) { animation-delay: .4s; }
+    @keyframes late { from { opacity: 0; } } @keyframes step { 0%, 70%, 100% { opacity: .2; } 25% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { #coming svg { animation: none; } }
   </style>
 </head>
 <body>
+  <div id="coming" role="status" aria-label="Your cat is on the way" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><ellipse cx="10" cy="13.5" rx="4.6" ry="3.8"/><ellipse cx="3.6" cy="9" rx="1.9" ry="2.5"/><ellipse cx="7.6" cy="5" rx="1.9" ry="2.6"/><ellipse cx="12.4" cy="5" rx="1.9" ry="2.6"/><ellipse cx="16.4" cy="9" rx="1.9" ry="2.5"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><ellipse cx="10" cy="13.5" rx="4.6" ry="3.8"/><ellipse cx="3.6" cy="9" rx="1.9" ry="2.5"/><ellipse cx="7.6" cy="5" rx="1.9" ry="2.6"/><ellipse cx="12.4" cy="5" rx="1.9" ry="2.6"/><ellipse cx="16.4" cy="9" rx="1.9" ry="2.5"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><ellipse cx="10" cy="13.5" rx="4.6" ry="3.8"/><ellipse cx="3.6" cy="9" rx="1.9" ry="2.5"/><ellipse cx="7.6" cy="5" rx="1.9" ry="2.6"/><ellipse cx="12.4" cy="5" rx="1.9" ry="2.6"/><ellipse cx="16.4" cy="9" rx="1.9" ry="2.5"/></svg></div>
   <script src="host.js"></script><script src="renderer.js"></script>
 </body>
 </html>

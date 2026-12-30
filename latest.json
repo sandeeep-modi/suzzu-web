@@ -1,12 +1,12 @@
 {
-  "version": "0.1.0",
-  "title": "",
-  "notes": [],
+  "version": "0.1.1",
+  "title": "Help is closer",
+  "notes": ["Get help and the website are in the menu and under Options", "Little paws show while Miso is on the way"],
   "urgent": false,
-  "page": "https://github.com/sandeeep-modi/suzzu-web/releases/latest",
+  "page": "https://suzzu.vercel.app/#download",
   "downloads": {
-    "mac-arm64": "https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.0/Suzzu-0.1.0-mac-arm64.dmg",
-    "mac-x64": "https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.0/Suzzu-0.1.0-mac-x64.dmg",
-    "windows-x64": "https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.0/Suzzu-0.1.0-windows-setup.exe"
+    "mac-arm64": "https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.1/Suzzu-0.1.1-mac-arm64.dmg",
+    "mac-x64": "https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.1/Suzzu-0.1.1-mac-x64.dmg",
+    "windows-x64": "https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.1/Suzzu-0.1.1-windows-setup.exe"
   }
 }
