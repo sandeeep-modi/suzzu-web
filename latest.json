@@ -1,0 +1,12 @@
+{
+  "version": "0.1.0",
+  "title": "",
+  "notes": [],
+  "urgent": false,
+  "page": "https://sandeeep-modi.github.io/get-suzzu/#download",
+  "downloads": {
+    "mac-arm64": "https://github.com/sandeeep-modi/get-suzzu/releases/download/v0.1.0/Suzzu-0.1.0-mac-arm64.dmg",
+    "mac-x64": "https://github.com/sandeeep-modi/get-suzzu/releases/download/v0.1.0/Suzzu-0.1.0-mac-x64.dmg",
+    "windows-x64": "https://github.com/sandeeep-modi/get-suzzu/releases/download/v0.1.0/Suzzu-0.1.0-windows-setup.exe"
+  }
+}

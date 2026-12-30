@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; img-src 'self' file:; script-src 'self'; style-src 'self' 'unsafe-inline'" />
+  <title>Garden</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: transparent; }
+    .plant, .lawn, .butterfly { position: absolute; }
+    .plant { transform-origin: 50% 100%; }
+    .plant img { display: block; width: 100%; transform-origin: 50% 100%; }
+    .lawn { left: 0; right: 0; bottom: 0; transform-origin: 50% 100%; background-repeat: repeat-x; }
+    .butterfly img { position: absolute; }
+  </style>
+</head>
+<body><script src="garden-host.js"></script><script src="garden.js"></script></body>
+</html>

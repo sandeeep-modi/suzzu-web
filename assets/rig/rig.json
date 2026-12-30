@@ -1,0 +1,286 @@
+{
+  "canvas": [
+    539,
+    576
+  ],
+  "texture_scale": 0.5,
+  "ground": 567,
+  "fx": {
+    "fx_z1": {
+      "file": "fx_z1.png",
+      "w": 32,
+      "h": 31
+    },
+    "fx_z2": {
+      "file": "fx_z2.png",
+      "w": 31,
+      "h": 29
+    },
+    "fx_bang": {
+      "file": "fx_bang.png",
+      "w": 73,
+      "h": 81
+    },
+    "fx_heart": {
+      "file": "fx_heart.png",
+      "w": 39,
+      "h": 37
+    }
+  },
+  "poses": {
+    "treat": {
+      "file": "pose_treat.png",
+      "x": 8,
+      "y": 4,
+      "w": 522,
+      "h": 574,
+      "accent": [
+        486.8,
+        197.5
+      ]
+    },
+    "sleep": {
+      "file": "pose_sleep.png",
+      "w": 664,
+      "h": 394
+    },
+    "leap": {
+      "file": "pose_leap.png",
+      "w": 720,
+      "h": 462
+    }
+  },
+  "props": {
+    "cushion": {
+      "file": "prop_cushion.png",
+      "w": 800,
+      "h": 250
+    },
+    "cushion_front": {
+      "file": "prop_cushion_front.png",
+      "w": 800,
+      "h": 250
+    },
+    "stool": {
+      "file": "prop_stool.png",
+      "w": 170,
+      "h": 110
+    },
+    "glass": {
+      "file": "prop_glass.png",
+      "w": 92,
+      "h": 126
+    },
+    "drop": {
+      "file": "prop_drop.png",
+      "w": 22,
+      "h": 28
+    },
+    "puddle": {
+      "file": "prop_puddle.png",
+      "w": 340,
+      "h": 46
+    },
+    "berry": {
+      "file": "prop_berry.png",
+      "w": 52,
+      "h": 58
+    },
+    "yarn": {
+      "file": "prop_yarn.png",
+      "w": 124,
+      "h": 124
+    },
+    "wing": {
+      "file": "prop_wing.png",
+      "w": 76,
+      "h": 104
+    },
+    "insect": {
+      "file": "prop_insect.png",
+      "w": 40,
+      "h": 84
+    },
+    "shard0": {
+      "file": "prop_shard0.png",
+      "w": 46,
+      "h": 64,
+      "at": [
+        -21.0,
+        -29.5
+      ]
+    },
+    "shard1": {
+      "file": "prop_shard1.png",
+      "w": 54,
+      "h": 64,
+      "at": [
+        17.0,
+        -29.0
+      ]
+    },
+    "shard2": {
+      "file": "prop_shard2.png",
+      "w": 54,
+      "h": 48,
+      "at": [
+        14.5,
+        3.0
+      ]
+    },
+    "shard3": {
+      "file": "prop_shard3.png",
+      "w": 44,
+      "h": 68,
+      "at": [
+        16.0,
+        27.0
+      ]
+    },
+    "shard4": {
+      "file": "prop_shard4.png",
+      "w": 38,
+      "h": 68,
+      "at": [
+        -13.0,
+        27.5
+      ]
+    },
+    "shard5": {
+      "file": "prop_shard5.png",
+      "w": 48,
+      "h": 88,
+      "at": [
+        -17.0,
+        14.5
+      ]
+    },
+    "shard6": {
+      "file": "prop_shard6.png",
+      "w": 44,
+      "h": 70,
+      "at": [
+        -22.0,
+        -26.5
+      ]
+    }
+  },
+  "turn": {
+    "half": {
+      "body": {
+        "file": "turn/half_body.png",
+        "x": -170.2,
+        "y": -510.8,
+        "w": 453.4,
+        "h": 513.4
+      },
+      "head": {
+        "file": "turn/half_head.png",
+        "x": -170.2,
+        "y": -510.8,
+        "w": 453.4,
+        "h": 513.4
+      },
+      "lids": {
+        "file": "turn/half_lids.png",
+        "x": -108.1,
+        "y": -283.0,
+        "w": 222.4,
+        "h": 37.1
+      },
+      "eye0": {
+        "file": "turn/half_eye0.png",
+        "x": -110.2,
+        "y": -337.5,
+        "w": 69.8,
+        "h": 89.4
+      },
+      "eye1": {
+        "file": "turn/half_eye1.png",
+        "x": 33.6,
+        "y": -327.7,
+        "w": 83.9,
+        "h": 93.7
+      },
+      "mouth": {
+        "file": "turn/half_mouth.png",
+        "x": -52.5,
+        "y": -256.9,
+        "w": 76.3,
+        "h": 38.2
+      },
+      "lid0": {
+        "file": "turn/half_lid0.png",
+        "x": -120.0,
+        "y": -343.0,
+        "w": 87.2,
+        "h": 41.4
+      },
+      "lid1": {
+        "file": "turn/half_lid1.png",
+        "x": 24.9,
+        "y": -333.2,
+        "w": 99.2,
+        "h": 43.6
+      }
+    },
+    "front": {
+      "body": {
+        "file": "turn/front_body.png",
+        "x": -203.3,
+        "y": -525.0,
+        "w": 408.8,
+        "h": 527.6
+      },
+      "head": {
+        "file": "turn/front_head.png",
+        "x": -203.3,
+        "y": -525.0,
+        "w": 408.8,
+        "h": 527.6
+      },
+      "lids": {
+        "file": "turn/front_lids.png",
+        "x": -122.6,
+        "y": -288.5,
+        "w": 245.3,
+        "h": 27.3
+      },
+      "eye0": {
+        "file": "turn/front_eye0.png",
+        "x": -124.8,
+        "y": -346.3,
+        "w": 82.8,
+        "h": 93.7
+      },
+      "eye1": {
+        "file": "turn/front_eye1.png",
+        "x": 42.0,
+        "y": -344.1,
+        "w": 83.9,
+        "h": 94.8
+      },
+      "mouth": {
+        "file": "turn/front_mouth.png",
+        "x": -38.7,
+        "y": -265.6,
+        "w": 76.3,
+        "h": 38.2
+      },
+      "lid0": {
+        "file": "turn/front_lid0.png",
+        "x": -132.4,
+        "y": -351.7,
+        "w": 98.1,
+        "h": 42.5
+      },
+      "lid1": {
+        "file": "turn/front_lid1.png",
+        "x": 33.3,
+        "y": -349.5,
+        "w": 98.1,
+        "h": 41.4
+      }
+    }
+  }
+}

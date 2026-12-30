@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 824 824">
+  <!-- The Suzzu logo: a paw whose pad is a heart. Every friend that moves in has paws. -->
+  <defs><linearGradient id="v" x2="0" y2="1"><stop stop-color="#8259ff"/><stop offset="1" stop-color="#5b2ee6"/></linearGradient></defs>
+  <rect width="824" height="824" rx="185" fill="url(#v)"/>
+  <g fill="#fff"><ellipse cx="172" cy="388" rx="64" ry="86" transform="rotate(-26 172 388)"/><ellipse cx="315" cy="232" rx="75" ry="100" transform="rotate(-8 315 232)"/><ellipse cx="509" cy="232" rx="75" ry="100" transform="rotate(8 509 232)"/><ellipse cx="652" cy="388" rx="64" ry="86" transform="rotate(26 652 388)"/></g>
+  <path transform="translate(412 566) scale(.86) translate(-412 -552)" d="M412 464C446 392 526 370 580 412C640 460 632 548 578 602C538 642 484 684 444 712Q412 734 380 712C340 684 286 642 246 602C192 548 184 460 244 412C298 370 378 392 412 464z" fill="#ff86a5"/>
+</svg>
