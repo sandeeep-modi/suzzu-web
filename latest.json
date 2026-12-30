@@ -3,10 +3,10 @@
   "title": "",
   "notes": [],
   "urgent": false,
-  "page": "https://github.com/sandeeep-modi/get-suzzu/releases/latest",
+  "page": "https://github.com/sandeeep-modi/suzzu-web/releases/latest",
   "downloads": {
-    "mac-arm64": "https://github.com/sandeeep-modi/get-suzzu/releases/download/v0.1.0/Suzzu-0.1.0-mac-arm64.dmg",
-    "mac-x64": "https://github.com/sandeeep-modi/get-suzzu/releases/download/v0.1.0/Suzzu-0.1.0-mac-x64.dmg",
-    "windows-x64": "https://github.com/sandeeep-modi/get-suzzu/releases/download/v0.1.0/Suzzu-0.1.0-windows-setup.exe"
+    "mac-arm64": "https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.0/Suzzu-0.1.0-mac-arm64.dmg",
+    "mac-x64": "https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.0/Suzzu-0.1.0-mac-x64.dmg",
+    "windows-x64": "https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.0/Suzzu-0.1.0-windows-setup.exe"
   }
 }
