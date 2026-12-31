@@ -55,6 +55,17 @@
   ],
   "redirects": [
     {
+      "source": "/((?!latest\\.json$).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "suzzu.vercel.app"
+        }
+      ],
+      "destination": "https://suzzu.online/$1",
+      "permanent": true
+    },
+    {
       "source": "/help.html",
       "destination": "/help",
       "permanent": true

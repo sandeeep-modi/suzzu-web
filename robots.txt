@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://suzzu.vercel.app/sitemap.xml
+Sitemap: https://suzzu.online/sitemap.xml

@@ -2,7 +2,7 @@
 
 A small cat for the edge of your screen, for macOS and Windows.
 
-- **Website:** https://suzzu.vercel.app
+- **Website:** https://suzzu.online
 - **Downloads:** see [Releases](https://github.com/sandeeep-modi/suzzu-web/releases)
 - **Something wrong, or an idea?** [Open an issue](https://github.com/sandeeep-modi/suzzu-web/issues), with your computer and what you were doing.
 
