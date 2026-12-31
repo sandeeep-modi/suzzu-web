@@ -3,16 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Suzzu, a cat for your desktop</title>
-<meta name="description" content="Suzzu puts Miso, a small grey-and-white cat, at the edge of your screen. Miso plays, naps, and reminds you to drink water, stretch and rest your eyes. Free for Mac and Windows.">
-<meta property="og:title" content="Suzzu, a cat for your desktop">
-<meta property="og:description" content="Miso lives at the edge of your screen, plays, naps, and reminds you to look after yourself. Free for Mac and Windows.">
-<meta property="og:image" content="https://raw.githubusercontent.com/sandeeep-modi/suzzu-web/main/media/poster.jpg">
+<title>Suzzu: a free desktop pet cat for Mac and Windows</title>
+<meta name="description" content="Suzzu is a free desktop pet for Mac and Windows. Miso, a small cat, lives at the edge of your screen, plays, naps, and reminds you to drink, stretch and rest your eyes.">
+<link rel="canonical" href="https://suzzu.vercel.app/">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:site_name" content="Suzzu">
 <meta property="og:type" content="website">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'">
+<meta property="og:url" content="https://suzzu.vercel.app/">
+<meta property="og:title" content="Suzzu: a free desktop pet cat for Mac and Windows">
+<meta property="og:description" content="Suzzu is a free desktop pet for Mac and Windows. Miso, a small cat, lives at the edge of your screen, plays, naps, and reminds you to drink, stretch and rest your eyes.">
+<meta property="og:image" content="https://suzzu.vercel.app/media/poster.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="Miso, a grey-and-white cat, at the edge of a computer screen">
+<meta name="twitter:card" content="summary_large_image">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://eu.i.posthog.com; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'">
 <link rel="icon" href="media/icon.png">
+<link rel="apple-touch-icon" href="media/icon.png">
+<link rel="preload" href="media/poster.webp" as="image" type="image/webp" fetchpriority="high">
 <link rel="preload" href="media/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script src="page.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://suzzu.vercel.app/#site", "name": "Suzzu", "url": "https://suzzu.vercel.app/"}, {"@type": "SoftwareApplication", "name": "Suzzu", "description": "Suzzu is a free desktop pet for Mac and Windows. Miso, a small cat, lives at the edge of your screen, plays, naps, and reminds you to drink, stretch and rest your eyes.", "url": "https://suzzu.vercel.app/", "image": "https://suzzu.vercel.app/media/icon.png", "screenshot": "https://suzzu.vercel.app/media/poster.jpg", "applicationCategory": "LifestyleApplication", "operatingSystem": "macOS 13 or later, Windows 10 or later", "softwareVersion": "0.1.1", "downloadUrl": "https://suzzu.vercel.app/#download", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "VideoObject", "name": "The Suzzu film", "description": "Meet Miso, a cat for the edge of your screen, in 32 seconds.", "thumbnailUrl": "https://suzzu.vercel.app/media/poster.jpg", "contentUrl": "https://suzzu.vercel.app/media/intro.mp4", "uploadDate": "2026-12-30T00:00:00Z", "duration": "PT32S"}]}</script>
 </head>
 <body>
 <div id="progress" aria-hidden="true"></div>
@@ -25,7 +37,7 @@
 <main id="top">
 <section class="hero wrap">
   <h1>Look after yourself at work. Miso will remind you.</h1>
-  <p class="lead">Suzzu is a small cat that lives at the edge of your screen. It keeps you company, reminds you to drink, stretch and rest your eyes, and steps out when you need to focus.</p>
+  <p class="lead">Suzzu is a free desktop pet: a small cat that lives at the edge of your screen. It keeps you company, reminds you to drink, stretch and rest your eyes, and steps out when you need to focus.</p>
   <div class="get">
     <a class="button for-mac" href="#download">Download for Mac</a>
     <a class="button for-windows" href="https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.1/Suzzu-0.1.1-windows-setup.exe">Download for Windows</a>
@@ -33,7 +45,7 @@
   <p class="fine">Free, no account. macOS 13 or later, Windows 10 or later.</p>
   <p class="on-phone">Open this page on your computer to download Suzzu.</p>
   <figure id="player" class="player" aria-label="The Suzzu film, 32 seconds">
-    <video id="film" src="media/intro.mp4" poster="media/poster.jpg" width="1920" height="1080" muted playsinline preload="none"></video>
+    <video id="film" poster="media/poster.webp" width="1920" height="1080" muted playsinline preload="none"><source src="media/intro-small.mp4" type="video/mp4" media="(max-width: 640px)"><source src="media/intro.mp4" type="video/mp4"></video>
     <i class="spin" aria-hidden="true"></i>
     <button id="sound" class="watch"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg><span>Watch with sound</span><small>0:32</small></button>
     <div class="controls">
@@ -51,10 +63,10 @@
   <p class="lead">Work makes it easy to forget the small things. Suzzu brings them back without getting in the way.</p>
   <div id="slides" class="slides" role="group" aria-roledescription="slideshow" aria-label="What Suzzu does for you">
     <div class="stage">
-      <div class="slide s-dread" id="slide-dread" role="tabpanel" aria-labelledby="tab-dread"><div><h3>You take the breaks you skip</h3><p>Water, a stretch and a rest for your eyes, at times you choose. You don’t have to watch the clock.</p></div><img src="assets/panel/hi.png" alt="Miso waving"></div>
-      <div class="slide s-company" id="slide-company" role="tabpanel" aria-labelledby="tab-company" inert><div><h3>A friend at the edge of your screen</h3><p>Miso naps, plays and chases yarn while you work, and is always happy to be petted.</p></div><img src="assets/panel/treat.png" alt="Miso holding a fish"></div>
-      <div class="slide s-calls" id="slide-calls" role="tabpanel" aria-labelledby="tab-calls" inert><div><h3>Out of the way when it counts</h3><p>Join a call and Miso walks off, then comes back when you hang up. Clicks go to the window underneath.</p></div><img src="assets/panel/walk.png" alt="Miso walking"></div>
-      <div class="slide s-free" id="slide-free" role="tabpanel" aria-labelledby="tab-free" inert><div><h3>Yours to keep, with no strings</h3><p>Suzzu costs nothing, and nothing about you is sent unless you agree.</p></div><img src="assets/panel/nap.png" alt="Miso asleep on its back"></div>
+      <div class="slide s-dread" id="slide-dread" role="tabpanel" aria-labelledby="tab-dread"><div><h3>You take the breaks you skip</h3><p>Water, a stretch and a rest for your eyes, at times you choose. You don’t have to watch the clock.</p></div><img src="media/hi.webp" alt="Miso waving" width="228" height="270"></div>
+      <div class="slide s-company" id="slide-company" role="tabpanel" aria-labelledby="tab-company" inert><div><h3>A friend at the edge of your screen</h3><p>Miso naps, plays and chases yarn while you work, and is always happy to be petted.</p></div><img src="media/treat.webp" alt="Miso holding a fish" width="228" height="270" loading="lazy"></div>
+      <div class="slide s-calls" id="slide-calls" role="tabpanel" aria-labelledby="tab-calls" inert><div><h3>Out of the way when it counts</h3><p>Join a call and Miso walks off, then comes back when you hang up. Clicks go to the window underneath.</p></div><img src="media/walk.webp" alt="Miso walking" width="183" height="270" loading="lazy"></div>
+      <div class="slide s-free" id="slide-free" role="tabpanel" aria-labelledby="tab-free" inert><div><h3>Yours to keep, with no strings</h3><p>Suzzu costs nothing, and nothing about you is sent unless you agree.</p></div><img src="media/nap.webp" alt="Miso asleep on its back" width="222" height="270" loading="lazy"></div>
     </div>
     <div class="tabs" role="tablist" aria-label="Benefits">
       <button role="tab" id="tab-dread" aria-controls="slide-dread" aria-selected="true"><i></i><b>Reminders you don’t dread</b><span>A cat having a stretch is easier to follow than one more notification.</span></button>
@@ -71,11 +83,11 @@
     <ol aria-hidden="true"><li data-for="water">Drink water</li><li data-for="stretch">Stretch</li><li data-for="eyes">Rest your eyes</li></ol>
     <p class="fine">Choose which ones you get and how often, or pause them for an hour or until tomorrow.</p></div>
   <div class="cards">
-      <article data-step="water"><video src="media/water.mp4" poster="media/water.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Miso drinking a glass of water through a straw"></video>
+      <article data-step="water"><video src="media/water.mp4" poster="media/water.webp" width="960" height="720" muted loop playsinline preload="none" aria-label="Miso drinking a glass of water through a straw"></video>
         <div><h3>Drink water</h3><p>About every 90 minutes. Miso has a glass, and you fill yours.</p><button class="link" data-do="remind-water">Do it with Miso</button></div></article>
-      <article data-step="stretch"><video src="media/stretch.mp4" poster="media/stretch.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Miso standing up and stretching to both sides"></video>
+      <article data-step="stretch"><video src="media/stretch.mp4" poster="media/stretch.webp" width="960" height="720" muted loop playsinline preload="none" aria-label="Miso standing up and stretching to both sides"></video>
         <div><h3>Stretch</h3><p>About every 90 minutes. Arms up, once to each side.</p><button class="link" data-do="remind-stretch">Do it with Miso</button></div></article>
-      <article data-step="eyes"><video src="media/eyes.mp4" poster="media/eyes.jpg" width="960" height="720" muted loop playsinline preload="none" aria-label="Miso resting its eyes while a countdown runs"></video>
+      <article data-step="eyes"><video src="media/eyes.mp4" poster="media/eyes.webp" width="960" height="720" muted loop playsinline preload="none" aria-label="Miso resting its eyes while a countdown runs"></video>
         <div><h3>Rest your eyes</h3><p>About every 30 minutes. Look at something far away for 20 seconds while Miso counts.</p><button class="link" data-do="remind-break">Do it with Miso</button></div></article>
   </div>
 </div></section>
@@ -134,12 +146,13 @@
 <section id="questions" class="wrap block questions" aria-labelledby="q">
   <h2 id="q">Questions</h2>
   <div>
+    <details><summary>What is a desktop pet?</summary><p>A small character that lives on your computer screen, over your other windows, and keeps you company while you work. Suzzu’s is Miso, a cat that also reminds you to take breaks. It runs on Mac and Windows.</p></details>
     <details><summary>Is it really free?</summary><p>Yes. No account, no trial.</p></details>
-    <details><summary>What do you know about me?</summary><p>Nothing is sent unless you agree. After a few days Suzzu asks once whether it may share anonymous counts, such as which activities you use, and reports when something breaks. Never your name or what you type. Say no and it works just the same.</p></details>
+    <details><summary>What do you know about me?</summary><p>Nothing is sent unless you agree. After a few days Suzzu asks once whether it may share anonymous counts, such as which activities you use, and reports when something breaks. Never your name or what you type. Say no and it works just the same. <a href="privacy">Everything about privacy</a> is on one page.</p></details>
     <details><summary>Will it slow my computer down?</summary><p>No, you won’t notice it. Suzzu uses about 270 MB of memory and barely touches the processor while Miso sits with you. That’s all.</p></details>
     <details><summary>Will Miso be there when I restart?</summary><p>Switch on “Open at login” in Suzzu’s Options.</p></details>
     <details><summary>Are there other animals?</summary><p>Miso is the only one for now. Mochi, a dog, is coming soon.</p></details>
-    <details><summary>Something is wrong. Who do I tell?</summary><p>Tell us on the <a href="help.html">help page</a>. It takes a minute, and we read everything.</p></details>
+    <details><summary>Something is wrong. Who do I tell?</summary><p>Tell us on the <a href="help">help page</a>. It takes a minute, and we read everything.</p></details>
   </div>
 </section>
 </main>
@@ -150,7 +163,7 @@
     <div class="about"><p class="brand"><img src="media/logo.svg" alt="" width="32" height="32">Suzzu</p><p>Small friends for the edge of your screen. First Miso, and soon Mochi.</p></div>
     <nav aria-label="Suzzu"><h3>Suzzu</h3><a href="#benefits">Benefits</a><a href="#reminders">Reminders</a><a href="#play">Try Miso</a><a href="#adopt">Adopt Miso</a></nav>
     <nav aria-label="Get it"><h3>Get it</h3><a href="#download">Mac</a><a href="#download">Windows</a><a href="https://github.com/sandeeep-modi/suzzu-web/releases">All versions</a></nav>
-    <nav aria-label="Help"><h3>Help</h3><a href="#install">How to install</a><a href="#questions">Questions</a><a href="help.html">Report a problem</a><a href="help.html#idea">Suggest something</a></nav>
+    <nav aria-label="Help"><h3>Help</h3><a href="#install">How to install</a><a href="#questions">Questions</a><a href="help">Report a problem</a><a href="help#idea">Suggest something</a><a href="privacy">Privacy</a></nav>
   </div>
   <p class="end">© 2026 Suzzu. No glasses were harmed. Well, a few.</p>
 </div></footer>
@@ -161,7 +174,7 @@
 <button id="touch" hidden aria-label="Pet Miso and open the chat"></button>
 <button id="ask" aria-expanded="false" aria-controls="chat">Chat<span> with Miso</span></button>
 <section id="chat" hidden aria-label="Chat with Miso">
-  <header><img src="media/miso.png" alt="" width="32" height="32"><div><b>Miso</b><span>Automatic answers. Nothing leaves this page.</span></div><button id="close" aria-label="Close the chat"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></header>
+  <header><img src="media/miso.webp" alt="" width="32" height="32"><div><b>Miso</b><span>Automatic answers. Nothing leaves this page.</span></div><button id="close" aria-label="Close the chat"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></header>
   <div id="log" role="log" aria-live="polite"></div>
   <div id="ideas"><button type="button">Is it free?</button><button type="button">Do a trick</button><button type="button">What about calls?</button></div>
   <form id="form"><label class="hide" for="question">Your message</label><input id="question" autocomplete="off" maxlength="200" placeholder="Ask, or say “take a walk”"><button aria-label="Send"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 15V3M4 8l5-5 5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></form>
@@ -173,7 +186,7 @@
       <p>Apple and Microsoft have not verified Suzzu yet, so your computer will warn you the first time. If enough people give Miso a home, I will get Suzzu verified and update it, so you won’t have to go through this again.</p>
       <p>Thank you for being patient with us. It means a lot to one small cat.</p>
       <p class="fine if-coming">Download not starting? <a id="again" href="#download">Try again</a></p></div>
-      <img src="media/sorry.png" alt="Miso looking sad, with a tear on one cheek" width="293" height="210"></div>
+      <img src="media/sorry.webp" alt="Miso looking sad, with a tear on one cheek" width="293" height="210" loading="lazy"></div>
 
     <div class="page" data-kind="mac"><h3>Move Suzzu in</h3><p>Open the file you downloaded and drag Suzzu into Applications.</p>
       <div class="mock move" aria-hidden="true"><img src="media/icon.png" alt=""><svg viewBox="0 0 60 20" width="60" height="20"><path d="M2 10h52M46 3l8 7-8 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Applications</span></div></div>
@@ -183,8 +196,8 @@
       <div class="mock row" aria-hidden="true"><p>“Suzzu” was blocked</p><div><span class="pick">Open Anyway</span></div></div>
       <p class="fine">The button stays for about an hour after you try to open Suzzu. On a work or school Mac it may be switched off.</p></div>
     <div class="page" data-kind="mac"><h3>Confirm, and say hi to Miso</h3><p>If your Mac asks again, choose <b>Open Anyway</b> or <b>Open</b>, then enter your Mac password.</p>
-      <img class="hi" src="assets/panel/hi.png" alt="Miso waving">
-      <p class="fine">Suzzu has no icon in the Dock. Look for it in the menu bar at the top of the screen. Still stuck? <a href="help.html">Tell us</a>.</p></div>
+      <img class="hi" src="media/hi.webp" alt="Miso waving" width="228" height="270" loading="lazy">
+      <p class="fine">Suzzu has no icon in the Dock. Look for it in the menu bar at the top of the screen. Still stuck? <a href="help">Tell us</a>.</p></div>
 
     <div class="page" data-kind="windows"><h3>Keep the file</h3><p>If your browser holds the download back, open its downloads list and choose <b>Keep</b>. In Edge it is under the three dots, and then <b>Show more</b>.</p>
       <div class="mock row" aria-hidden="true"><p>Suzzu-0.1.1-windows-setup.exe</p><div><span class="pick">Keep</span></div></div></div>
@@ -192,7 +205,7 @@
       <div class="mock blue" aria-hidden="true"><p>Windows protected your PC</p><u class="pick">More info</u></div></div>
     <div class="page" data-kind="windows"><h3>Allow it</h3><p>Choose <b>Run anyway</b>, and Suzzu installs itself.</p>
       <div class="mock blue" aria-hidden="true"><p>Windows protected your PC</p><div><span class="pick">Run anyway</span><span>Don’t run</span></div></div>
-      <p class="fine">No “Run anyway”? Smart App Control may be on, or your work or school may block it. Smart App Control cannot make an exception for one app, and turning it off lowers protection for all of them, so we suggest waiting for a verified Suzzu. Still stuck? <a href="help.html">Tell us</a>.</p></div>
+      <p class="fine">No “Run anyway”? Smart App Control may be on, or your work or school may block it. Smart App Control cannot make an exception for one app, and turning it off lowers protection for all of them, so we suggest waiting for a verified Suzzu. Still stuck? <a href="help">Tell us</a>.</p></div>
   </div>
   <footer class="walk"><button id="step-prev" class="button second">Previous</button><span id="step-count"></span><button id="step-next" class="button">Next</button></footer>
 </dialog>
@@ -202,6 +215,5 @@
   <p id="rain-word" aria-live="polite"></p><p class="how">Move the pointer, your finger, or the arrow keys</p>
   <div id="rain-end" hidden><h2 id="rain-verdict"></h2><p id="rain-count"></p><button id="rain-again" class="button">Play again</button><button id="rain-done" class="button second">Back to the page</button></div>
 </div>
-<script src="page.js"></script>
 </body>
 </html>

@@ -1,0 +1,7 @@
+# Suzzu
+
+> Suzzu is a free desktop pet for macOS 13 or later and Windows 10 or later. Miso, a small grey-and-white cat, lives at the edge of the screen, plays and naps, and reminds you to drink water, stretch and rest your eyes. It walks off during calls. No account, no ads.
+
+- [Website and downloads](https://suzzu.vercel.app/)
+- [Help](https://suzzu.vercel.app/help)
+- [Privacy](https://suzzu.vercel.app/privacy)

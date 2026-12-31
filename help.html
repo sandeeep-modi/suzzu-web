@@ -3,9 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Help with Suzzu</title>
+<title>Help with Suzzu, the desktop pet</title>
 <meta name="description" content="Tell us what went wrong with Suzzu, or what you would like Miso to do.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src https://script.google.com https://script.googleusercontent.com; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'">
+<link rel="canonical" href="https://suzzu.vercel.app/help">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:site_name" content="Suzzu">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://suzzu.vercel.app/help">
+<meta property="og:title" content="Help with Suzzu, the desktop pet">
+<meta property="og:description" content="Tell us what went wrong with Suzzu, or what you would like Miso to do.">
+<meta property="og:image" content="https://suzzu.vercel.app/media/poster.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="Miso, a grey-and-white cat, at the edge of a computer screen">
+<meta name="twitter:card" content="summary_large_image">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src https://eu.i.posthog.com https://script.google.com https://script.googleusercontent.com; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'">
 <link rel="icon" href="media/icon.png">
 <link rel="preload" href="media/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
@@ -23,7 +35,7 @@
     <h2>What helps us fix it</h2>
     <ul><li>What you were doing just before it happened</li><li>What you expected Miso to do instead</li><li>Whether it happens every time</li></ul>
     <p class="fine">Mac or Windows warning you about Suzzu? It is not verified by Apple or Microsoft yet, and <a href="./#install">these steps</a> show what to click.</p>
-    <img src="assets/panel/surprise.png" alt="Miso looking surprised">
+    <img src="media/surprise.webp" alt="Miso looking surprised" width="206" height="270">
   </div>
   <div class="sheet">
     <form id="report">
@@ -40,7 +52,7 @@
       <div id="reply"><label class="field" for="email">Your email, if you would like a reply</label><input id="email" name="email" type="email" maxlength="200" autocomplete="email"></div>
       <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
       <button class="button">Send</button>
-      <p class="fine" id="where">It is kept in a private Google Sheet that only the makers of Suzzu can open. Your email is used for the reply and nothing else.</p>
+      <p class="fine" id="where">It is kept in a private Google Sheet that only the makers of Suzzu can open. Your email is used for the reply and nothing else. <a href="privacy">Privacy</a></p>
     </form>
     <p id="sent" role="status"></p>
   </div>
@@ -51,7 +63,7 @@
     <div class="about"><p class="brand"><img src="media/logo.svg" alt="" width="32" height="32">Suzzu</p><p>Small friends for the edge of your screen. First Miso, and soon Mochi.</p></div>
     <nav aria-label="Suzzu"><h3>Suzzu</h3><a href="./#benefits">Benefits</a><a href="./#reminders">Reminders</a><a href="./#play">Try Miso</a><a href="./#adopt">Adopt Miso</a></nav>
     <nav aria-label="Get it"><h3>Get it</h3><a href="./#download">Mac</a><a href="./#download">Windows</a><a href="https://github.com/sandeeep-modi/suzzu-web/releases">All versions</a></nav>
-    <nav aria-label="Help"><h3>Help</h3><a href="./#install">How to install</a><a href="./#questions">Questions</a><a href="help.html">Report a problem</a><a href="help.html#idea">Suggest something</a></nav>
+    <nav aria-label="Help"><h3>Help</h3><a href="./#install">How to install</a><a href="./#questions">Questions</a><a href="help">Report a problem</a><a href="help#idea">Suggest something</a><a href="privacy">Privacy</a></nav>
   </div>
   <p class="end">© 2026 Suzzu. No glasses were harmed. Well, a few.</p>
 </div></footer>
