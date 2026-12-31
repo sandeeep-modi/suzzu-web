@@ -1,6 +1,6 @@
 # Suzzu
 
-A small cat for the edge of your screen, for macOS and Windows.
+Desktop friends for macOS and Windows: small characters that live at the edge of your screen, each with their own tricks. Miso, a cat, is the first.
 
 - **Website:** https://suzzu.online
 - **Downloads:** see [Releases](https://github.com/sandeeep-modi/suzzu-web/releases)
