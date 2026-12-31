@@ -1,8 +1,8 @@
 {
   "version": "0.1.3",
-  "title": "A new look",
-  "notes": ["Suzzu has a new logo", "The website moved to suzzu.online"],
-  "urgent": false,
+  "title": "Safer, with a new look",
+  "notes": ["Better protected against other programs", "A new logo"],
+  "urgent": true,
   "page": "https://suzzu.online/#download",
   "downloads": {
     "mac-arm64": "https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.3/Suzzu-0.1.3-mac-arm64.dmg",
