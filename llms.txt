@@ -21,3 +21,4 @@
 - [Website and downloads](https://suzzu.online/): what Suzzu does, a live Miso to try, and the downloads
 - [Help](https://suzzu.online/help): report a problem, ask a question or suggest something
 - [Privacy](https://suzzu.online/privacy): what is counted, what is never seen, and who keeps it
+- [Terms](https://suzzu.online/terms): free to use; no reselling, copying, or reuse of the characters

@@ -17,4 +17,5 @@ Suzzu is a free app that puts a small character at the edge of your screen. Miso
 - **Something wrong, or an idea?** [Open an issue](https://github.com/sandeeep-modi/suzzu-web/issues) or use the [help page](https://suzzu.online/help)
 
 This repository holds the finished website and the installers.
+Suzzu is free to use but not open source. Please do not copy, resell or reuse the app or its characters: see the [terms](https://suzzu.online/terms).
 The lettering is Playpen Sans and Figtree, both under the SIL Open Font License.
