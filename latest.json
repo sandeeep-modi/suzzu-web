@@ -1,12 +1,12 @@
 {
-  "version": "0.1.3",
-  "title": "Safer, with a new look",
-  "notes": ["Better protected against other programs", "A new logo"],
+  "version": "0.1.4",
+  "title": "A fresh new look",
+  "notes": ["A new logo", "Small fixes and polish"],
   "urgent": true,
   "page": "https://suzzu.online/#download",
   "downloads": {
-    "mac-arm64": "https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.3/Suzzu-0.1.3-mac-arm64.dmg",
-    "mac-x64": "https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.3/Suzzu-0.1.3-mac-x64.dmg",
-    "windows-x64": "https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.3/Suzzu-0.1.3-windows-setup.exe"
+    "mac-arm64": "https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.4/Suzzu-0.1.4-mac-arm64.dmg",
+    "mac-x64": "https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.4/Suzzu-0.1.4-mac-x64.dmg",
+    "windows-x64": "https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.4/Suzzu-0.1.4-windows-setup.exe"
   }
 }
