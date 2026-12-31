@@ -123,11 +123,34 @@
     <article><h3>Mac</h3><p>macOS 13 or later</p>
       <a class="button" href="https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.1/Suzzu-0.1.1-mac-arm64.dmg">Apple silicon <span>120 MB</span></a>
       <a class="button second" href="https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.1/Suzzu-0.1.1-mac-x64.dmg">Intel <span>127 MB</span></a>
-      <p class="fine">M1 and newer Macs have Apple silicon. Apple menu &gt; About This Mac tells you which chip is yours.</p>
-      <details><summary>Opening it the first time</summary><ol><li>Open the file and drag Suzzu into Applications.</li><li>Open Suzzu. macOS says it cannot check it, because Suzzu has no paid Apple certificate yet.</li><li>Go to System Settings &gt; Privacy &amp; Security and choose <b>Open Anyway</b>.</li></ol></details></article>
+      <p class="fine">M1 and newer Macs have Apple silicon. Apple menu &gt; About This Mac tells you which chip is yours.</p></article>
     <article><h3>Windows</h3><p>Windows 10 or later, 64-bit</p>
-      <a class="button" href="https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.1/Suzzu-0.1.1-windows-setup.exe">Windows <span>105 MB</span></a>
-      <details><summary>Opening it the first time</summary><ol><li>Open the file you downloaded.</li><li>Windows may show a blue SmartScreen window, because Suzzu has no paid certificate yet.</li><li>Choose <b>More info</b>, then <b>Run anyway</b>.</li></ol></details></article>
+      <a class="button" href="https://github.com/sandeeep-modi/suzzu-web/releases/download/v0.1.1/Suzzu-0.1.1-windows-setup.exe">Windows <span>105 MB</span></a></article>
+  </div>
+
+  <div id="install" class="install">
+    <h2>Opening Suzzu the first time</h2>
+    <p class="lead">Apple and Microsoft have not verified Suzzu yet, so your computer will warn you. You only need to do this once for each download. Do it only with a file you got from this page.</p>
+    <div class="ways">
+      <article id="install-mac"><h3>On a Mac</h3><ol>
+        <li><b>Move Suzzu in.</b> Open the file you downloaded and drag Suzzu into Applications.</li>
+        <li><b>Open it once.</b> Open Suzzu from Applications. When the warning appears, choose <b>Done</b> (or <b>Cancel</b>), not Move to Trash.
+          <div class="mock" aria-hidden="true"><p>“Suzzu” was not opened</p><div><span>Move to Trash</span><span class="pick">Done</span></div></div></li>
+        <li><b>Allow it.</b> Go to System Settings &gt; Privacy &amp; Security, scroll down to Security and choose <b>Open Anyway</b>. The button stays for about an hour after you try to open Suzzu.
+          <div class="mock row" aria-hidden="true"><p>“Suzzu” was blocked</p><div><span class="pick">Open Anyway</span></div></div></li>
+        <li><b>Confirm.</b> If your Mac asks again, choose <b>Open Anyway</b> or <b>Open</b>, then enter your Mac password.</li>
+      </ol><p class="fine">Suzzu has no icon in the Dock. Look for it in the menu bar at the top of the screen.</p></article>
+      <article id="install-windows"><h3>On Windows</h3><ol>
+        <li><b>Keep the file.</b> If your browser holds the download back, open its downloads list and choose <b>Keep</b>. In Edge it is under the three dots, and then <b>Show more</b>.</li>
+        <li><b>Open it.</b> Open the file you downloaded. In the blue window, choose <b>More info</b>.
+          <div class="mock blue" aria-hidden="true"><p>Windows protected your PC</p><u class="pick">More info</u></div></li>
+        <li><b>Allow it.</b> Choose <b>Run anyway</b>, and Suzzu installs itself.
+          <div class="mock blue" aria-hidden="true"><p>Windows protected your PC</p><div><span class="pick">Run anyway</span><span>Don’t run</span></div></div></li>
+      </ol><p class="fine">No “Run anyway”? Smart App Control may be on. It blocks unverified apps and cannot make an exception for just one. Turning it off lowers protection for every app, so we suggest leaving it on and waiting for a verified Suzzu.</p></article>
+    </div>
+    <p class="fine">On a work or school computer, these steps may be switched off. Ask the people who look after it. Still stuck? <a href="help.html">Tell us</a>.</p>
+    <aside class="sorry" data-in aria-labelledby="sorry"><img src="media/sorry.png" alt="Miso looking sad, with a tear on one cheek" width="293" height="210">
+      <div><h3 id="sorry">Miso and I are sorry about this</h3><p>I know a warning is not a nice way to meet a cat. If enough people give Miso a home, I will get Suzzu verified and update it, so you won’t have to go through this again.</p><p>Thank you for being patient with us. It means a lot to one small cat.</p></div></aside>
   </div>
 </div></section>
 
@@ -150,7 +173,7 @@
     <div class="about"><p class="brand"><img src="media/logo.svg" alt="" width="32" height="32">Suzzu</p><p>Small friends for the edge of your screen. First Miso, and soon Mochi.</p></div>
     <nav aria-label="Suzzu"><h3>Suzzu</h3><a href="#benefits">Benefits</a><a href="#reminders">Reminders</a><a href="#play">Try Miso</a><a href="#adopt">Adopt Miso</a></nav>
     <nav aria-label="Get it"><h3>Get it</h3><a href="#download">Mac</a><a href="#download">Windows</a><a href="https://github.com/sandeeep-modi/suzzu-web/releases">All versions</a></nav>
-    <nav aria-label="Help"><h3>Help</h3><a href="#questions">Questions</a><a href="help.html">Report a problem</a><a href="help.html#idea">Suggest something</a></nav>
+    <nav aria-label="Help"><h3>Help</h3><a href="#install">How to install</a><a href="#questions">Questions</a><a href="help.html">Report a problem</a><a href="help.html#idea">Suggest something</a></nav>
   </div>
   <p class="end">© 2026 Suzzu. No glasses were harmed. Well, a few.</p>
 </div></footer>
