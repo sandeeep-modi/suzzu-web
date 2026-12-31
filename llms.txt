@@ -1,7 +1,23 @@
 # Suzzu
 
-> Suzzu is a free desktop friend app for macOS 13 or later and Windows 10 or later: small characters that keep you company while you work, each with their own tricks. Miso, a small grey-and-white cat, is the first and the only one so far; a dog, Mochi, is coming soon. Miso lives at the edge of the screen, plays and naps, and reminds you to drink water, stretch and rest your eyes. It walks off during calls. No account, no ads.
+> Suzzu is a free break reminder and desktop friend app for Mac and Windows. A small character lives at the edge of your screen, keeps you company while you work, and reminds you to drink water, stretch and rest your eyes. Miso, a grey-and-white cat, is the first and so far the only character. Mochi, a dog, is coming soon.
 
-- [Website and downloads](https://suzzu.online/)
-- [Help](https://suzzu.online/help)
-- [Privacy](https://suzzu.online/privacy)
+## Facts
+
+- Price: free, with no account, no trial and no ads
+- Mac: macOS 13 or later, Apple silicon or Intel
+- Windows: Windows 10 or later, 64-bit
+- Phones: there is no version for phones
+- Reminders: water and a stretch about every 90 minutes each, and a 20-second rest for the eyes about every 30 minutes. Each can be set from every 5 minutes to every 4 hours, or switched off, and all can be paused
+- Focus: Miso walks off the screen during calls, videos, Do Not Disturb and busy typing, and comes back afterwards
+- Play: Miso naps, chases yarn, catches butterflies, knocks over a glass and walks in a garden, and can be petted and carried
+- Privacy: anonymous counts and error reports are sent only if you agree. Suzzu counts key presses to notice busy typing, but never sees which keys
+- Memory: about 270 MB
+- First start: Apple and Microsoft have not verified Suzzu yet, so the computer shows a warning. The website shows what to click
+- To remove it: on a Mac, quit Suzzu and drag it from Applications to the Trash. On Windows, use Settings > Apps
+
+## Pages
+
+- [Website and downloads](https://suzzu.online/): what Suzzu does, a live Miso to try, and the downloads
+- [Help](https://suzzu.online/help): report a problem, ask a question or suggest something
+- [Privacy](https://suzzu.online/privacy): what is counted, what is never seen, and who keeps it
